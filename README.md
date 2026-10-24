@@ -1,5 +1,6 @@
 # Department Timetable Viewer - Computer Engineering
 
+[![Live Demo](https://img.shields.io/badge/Demo-Live_Website-2ea44f?style=flat-square&logo=googlechrome&logoColor=white)](https://swarajshelke12.github.io/Time_Table_GSMV/)
 [![PWA Ready](https://img.shields.io/badge/PWA-Ready-10b981?style=flat-square&logo=pwa)](./manifest.json)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](./index.html)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](./assets/css/style.css)
@@ -7,6 +8,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
 A lightweight, offline-capable timetable web application for Computer Engineering students across classes: **SE-1, SE-2, TE-1, TE-2, and BE**.
+
+> **Live Demo:** [swarajshelke12.github.io/Time_Table_GSMV](https://swarajshelke12.github.io/Time_Table_GSMV/)
 
 ---
 
@@ -37,6 +40,7 @@ TimeTable GSMV/
 ├── index.html                # Semantic HTML skeleton & SPA view containers
 ├── manifest.json             # PWA Web App Manifest for mobile installation
 ├── sw.js                     # Service Worker for offline asset caching
+├── LICENSE                   # MIT License
 └── README.md                 # Project documentation
 ```
 
@@ -45,7 +49,7 @@ TimeTable GSMV/
 ## How to Use & Install
 
 ### Web Browser
-1. Open `index.html` in any modern web browser.
+1. Visit the [Live Website](https://swarajshelke12.github.io/Time_Table_GSMV/) or open `index.html` locally in any modern browser.
 2. Select a class (`SE-1`, `SE-2`, `TE-1`, `TE-2`, or `BE`).
 3. Select a batch (`A1` to `C3`, or `ALL`) to view practical sessions.
 

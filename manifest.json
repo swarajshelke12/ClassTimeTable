@@ -3,6 +3,7 @@
   "short_name": "Timetable",
   "description": "Fast and responsive class timetable viewer for Computer Engineering students.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#fcfcfd",
   "theme_color": "#000000",
